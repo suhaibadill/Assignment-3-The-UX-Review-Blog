@@ -7,8 +7,15 @@
 /* Globel Styles */
 
 .container {
-  max-width: 80%;
+  max-width: 1280px;
   margin: auto;
+}
+
+body {
+  font-family: "Exo", sans-serif;
+  line-height: 1.5;
+  color: #000;
+  height: 10000px;
 }
 
 a,
@@ -20,6 +27,104 @@ a {
   text-decoration: none;
 }
 
-li {
+ul {
   list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.flex-between-center {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-gap {
+  display: flex;
+  column-gap: 20px;
+}
+
+.custom-shadow {
+  box-shadow: 6px 6px 0 #000;
+}
+
+.text-shadow {
+  text-shadow: 1px 1px 0 #333;
+}
+
+.border-2{
+  border: 2px solid #000;
+}
+
+p{
+  font-size: 30px;
+  font-weight: 700;
+}
+
+/* Navbar */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+}
+
+.navbar .container {
+  padding: 16px;
+
+}
+
+.navbar .content {
+  background-color: #FFFFFF;
+  padding: 12px 24px;
+  border-radius: 16px;
+}
+
+.navbar .content .logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: #111;
+}
+
+.navbar .content .logo span {
+  
+  color: #f97200;
+}
+
+.navbar .content .nav-links li a {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #111;
+}
+
+.navbar .content .nav-links li .star-icon {
+  margin-left: 16px;
+  font-size: 12px;
+  color: #D1D5DC;
+}
+
+.navbar .content .btn-subscribe {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  background-color: #FED05B;
+  border-radius: 3.40282e38px;
+}
+
+.navbar .content .padeg {
+  display: none;
 }
