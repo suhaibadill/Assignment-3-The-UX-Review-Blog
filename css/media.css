@@ -1,3 +1,69 @@
+@media screen and (max-width: 480px) {
+  #home {
+    padding: 100px 0 60px;
+  }
+
+  #home .home-text h1 {
+    font-size: 54px;
+    line-height: 68px;
+  }
+
+  #home .home-text p {
+    font-size: 18px;
+    line-height: 24px;
+  }
+
+  #home .home-text .buttons .btn {
+    font-size: 14px;
+  }
+
+  #home .home-content .home-img img {
+    height: 320px;
+  }
+}
+
+@media screen and (min-width: 479px) and (max-width: 767px) {
+
+   #home {
+    padding: 120px 0 64px;
+  }
+
+  #home .home-text h1 {
+    font-size: 63px;
+    line-height: 79px;
+  }
+
+  #home .home-text p {
+    font-size: 21px;
+    line-height: 28px;
+  }
+
+  #home .home-text .buttons .btn {
+    font-size: 18px;
+  }
+  #home .home-content .home-img img {
+    height: 376px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+ #home {
+    padding: 130px 0 60px;
+  }
+
+  #home .home-content {
+    flex-direction: column;
+  }
+
+  #home .home-content .home-img {
+    align-self: normal;
+  }
+
+  #home .home-content .home-img img {
+    transform: none;
+    width: 100%;
+  }
+}
 
 @media screen and (max-width: 1279px) {
   .navbar .content .nav-links {
@@ -7,7 +73,6 @@
   .navbar .content .btn-subscribe {
     display: none;
   }
-
 
   .navbar .content .padeg {
     width: 42px;
