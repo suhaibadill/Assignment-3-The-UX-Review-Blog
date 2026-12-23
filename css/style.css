@@ -64,13 +64,29 @@ button {
   border: 2px solid #000;
 }
 
+.bd-y {
+  padding-block: 80px;
+}
+
+.pd-x-32 {
+  padding: 0 32px;
+}
+
+.btn {
+  position: relative;
+  padding: 16px 32px;
+  font-size: 20px;
+  font-weight: 700;
+  border: 4px solid #000;
+  box-shadow: 6px 6px 0 #000;
+}
+
 .tag {
   font-size: 14px;
   font-weight: 700;
   padding: 8px 16px;
   background-color: #000;
   color: #fff;
-  transform: rotate(-2deg);
 }
 
 .badge {
@@ -81,6 +97,24 @@ button {
   font-size: 12px;
   font-weight: 700;
   border: 2px solid #000;
+}
+
+.badge-red {
+  background-color: #fb2c36;
+  transform: rotate(12deg);
+  z-index: 50;
+}
+
+.badge-blue {
+  background-color: #2b7fff;
+  transform: rotate(-12deg);
+  z-index: 50;
+}
+
+.badge-purple {
+  background-color: #ad46ff;
+  transform: rotate(45deg);
+  z-index: 50;
 }
 
 /* Navbar */
@@ -149,7 +183,7 @@ button {
   position: relative;
 }
 
-#home .shape{
+#home .shape {
   position: absolute;
   opacity: 0.1;
 }
@@ -179,16 +213,12 @@ button {
   height: 112px;
   background-color: #2b7fff;
   transform: rotate(45deg);
-  
 }
 
-#home .container {
-  padding: 0 32px;
-}
 
 #home .home-content {
   display: flex;
-flex-wrap: wrap;
+  flex-wrap: wrap;
   gap: 64px;
 }
 
@@ -198,6 +228,7 @@ flex-wrap: wrap;
 
 #home .home-text .tag {
   margin-bottom: 24px;
+  transform: rotate(-2deg);
 }
 
 #home .home-text h1 {
@@ -232,24 +263,16 @@ flex-wrap: wrap;
   gap: 15px;
 }
 
-#home .home-text .buttons .btn {
-  position: relative;
-  padding: 16px 32px;
-  font-size: 20px;
-  font-weight: 700;
-  border: 4px solid #000;
-  box-shadow: 6px 6px 0 #000;
-  z-index: 99;
-}
-
 #home .home-text .buttons .btn-start {
   background-color: #000;
   color: #fff;
+  z-index: 30;
 }
 
 #home .home-text .buttons .btn-intro {
   background-color: #fff;
   color: #000;
+  z-index: 30;
 }
 
 #home .home-content .home-img {
@@ -265,12 +288,6 @@ flex-wrap: wrap;
   font-size: 16px;
 }
 
-.badge-red {
-  background-color: #fb2c36;
-  transform: rotate(12deg);
-  z-index: 50;
-}
-
 #home .home-content .home-img img {
   width: 100%;
   height: 392px;
@@ -278,4 +295,223 @@ flex-wrap: wrap;
   border: 4px solid #000;
   box-shadow: 6px 6px 0 #000;
   transform: rotate(2deg);
+}
+
+/* Article */
+
+#article .article-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+}
+
+#article .article-content .article-list {
+  flex: 2;
+}
+
+#article .article-content .article-list .article-title h2 {
+  font-size: 48px;
+  line-height: 48px;
+  font-weight: 900;
+  margin-bottom: 48px;
+}
+
+#article .article-content .article-list .article-title span {
+  transform: rotate(2deg);
+}
+
+#article .article-content .article-list .article-card {
+  display: flex;
+  gap: 24px;
+  padding: 32px;
+  background-color: #fff;
+  border: 4px solid #000;
+  margin-bottom: 32px;
+}
+
+#article .article-content .article-list .article-card .article-img {
+  position: relative;
+}
+
+#article .article-content .article-list .article-card .article-img img {
+  width: 160px;
+  height: 128px;
+}
+
+#article .article-content .article-list .article-card .article-img .badge {
+  font-size: 12px;
+  padding: 4px 8px;
+}
+
+#article .article-content .article-list .article-card .article-info .label {
+  font-size: 12px;
+  font-weight: 700;
+  background-color: #ffdf20;
+  padding: 4px 12px;
+  box-shadow: 3px 3px 0 #000;
+  transform: rotate(-1deg);
+  margin-bottom: 12px;
+}
+
+#article
+  .article-content
+  .article-list
+  .article-card
+  .article-info
+  .label-green {
+  background-color: #7bf1a8;
+  transform: rotate(1deg);
+}
+
+#article
+  .article-content
+  .article-list
+  .article-card
+  .article-info
+  .label-purple {
+  background-color: #fda5d5;
+}
+
+#article .article-content .article-list .article-card .article-info h3 {
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+#article .article-content .article-list .article-card .article-info p {
+  font-size: 18px;
+  line-height: 29px;
+  margin-bottom: 16px;
+}
+
+#article
+  .article-content
+  .article-list
+  .article-card
+  .article-info
+  .article-meta
+  span {
+  font-size: 14px;
+  font-weight: 600;
+  vertical-align: middle;
+  margin-right: 24px;
+}
+
+#article
+  .article-content
+  .article-list
+  .article-card
+  .article-info
+  .article-meta
+  span
+  i {
+  margin-right: 8px;
+}
+
+#article
+  .article-content
+  .article-list
+  .article-card
+  .article-info
+  .article-meta
+  span
+  .fa-heart {
+  color: #fb2c36;
+}
+
+#article .article-content .article-list .more-articles {
+  display: flex;
+  justify-content: center;
+}
+
+#article .article-content .article-list .more-articles .btn-more {
+  padding: 16px 48px;
+  background-color: #000;
+  color: #fff;
+  margin-top: 20px;
+}
+
+/* Sidebar */
+
+#article .article-content .sidebar {
+  flex: 1;
+  position: sticky;
+  top: 110px;
+}
+
+#article .article-content .sidebar .box {
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 6px 6px 0 #000;
+}
+
+#article .article-content .sidebar .box h3 {
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 900;
+  margin-bottom: 24px;
+}
+
+#article .article-content .sidebar .box .item {
+  display: flex;
+  
+}
+
+#article .article-content .sidebar .box .item .number span {
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 900;
+  margin-right: 16px;
+}
+
+#article .article-content .sidebar .box .item .number .one {
+  color: #fb2c36;
+}
+
+#article .article-content .sidebar .box .item .number .two {
+  color: #2b7fff;
+}
+
+#article .article-content .sidebar .box .item .number .three {
+  color: #ad46ff;
+}
+
+#article .article-content .sidebar .box .item .item-text h4 {
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+#article .article-content .sidebar .box .item .item-text p {
+  font-size: 14px;
+  line-height: 28px;
+  color: #525252;
+}
+
+#article .article-content .sidebar .box .category {
+  display: block;
+  margin-top: 12px;
+  padding: 12px 16px;
+  font-weight: 700;
+}
+
+.tech {
+  background-color: #fef9c2;
+}
+
+.design {
+  background-color: #bdfce7;
+}
+
+.culture {
+  background-color: #fce7f3;
+}
+
+.opinion {
+  background-color: #dbeafe;
+}
+
+.tutorials {
+  background-color: #f3e8ff;
 }
