@@ -118,6 +118,11 @@ button {
   z-index: 50;
 }
 
+.shape {
+  position: absolute;
+  opacity: 0.1;
+}
+
 /* Navbar */
 
 .navbar {
@@ -182,11 +187,6 @@ button {
   padding: 144px 0 64px;
   overflow: hidden;
   position: relative;
-}
-
-#home .shape {
-  position: absolute;
-  opacity: 0.1;
 }
 
 #home .shape-1 {
@@ -522,3 +522,130 @@ button {
 .tutorials {
   background-color: #f3e8ff;
 }
+
+/* Authors */
+
+#authors {
+  position: relative;
+  background-color: #ffd230;
+}
+
+#authors .shape-4 {
+  top: 40px;
+  right: 40px;
+  width: 160px;
+  height: 160px;
+  background-color: #000;
+  transform: rotate(45deg);
+}
+
+#authors .shape-5 {
+  bottom: 40px;
+  left: 40px;
+  width: 128px;
+  height: 128px;
+  background-color: #fb2c36;
+  transform: rotate(-12deg);
+}
+
+.section-title {
+  margin-bottom: 64px;
+  text-align: center;
+  position: relative;
+}
+
+.section-title h3 {
+  font-size: 48px;
+  line-height: 1;
+  font-weight: 900;
+  margin-bottom: 16px;
+}
+
+.section-title p {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 600;
+  color: #525252;
+}
+
+.line {
+  width: 128px;
+  height: 8px;
+  margin: 16px auto 0;
+  background-color: #000;
+  transform: rotate(1deg);
+}
+
+ #authors .authors-cards {
+  display: flex;
+  gap: 32px;
+
+}
+
+#authors .authors-cards .author {
+  padding: 32px;
+  text-align: center;
+  border: 4px solid #000;
+  position: relative;
+
+}
+
+#authors .authors-cards .alix {
+  background-color: #FEF9C2;
+}
+
+#authors .authors-cards .arnold {
+  background-color: #DBFCE7;
+}
+
+#authors .authors-cards .mike {
+  background-color: #FCE7F3;
+}
+
+#authors .authors-cards .author .badge {
+  top: 24px;
+  right: 24px;
+}
+
+#authors .authors-cards .author img {
+  width: 128px;
+  height: 128px;
+  margin-bottom: 16px;
+  border: 4px solid #000;
+}
+
+#authors .authors-cards .author h4 {
+  font-size: 30px;
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+#authors .authors-cards .author .role {
+  font-weight: 700;
+  color: #525252;
+  margin-bottom: 16px;
+}
+
+#authors .authors-cards .author .desc {
+  line-height: 1.6;
+  margin-bottom: 24px;
+
+}
+
+#authors .authors-cards .author .accounts {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+#authors .authors-cards .author .accounts a {
+  font-size: 18px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+  color: #fff;
+} 
