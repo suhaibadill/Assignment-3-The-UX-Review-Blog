@@ -18,13 +18,121 @@
   }
 
   #home .home-content .home-img img {
-    height: 320px;
+    height: 280px;
+  }
+
+  /* Article */
+
+  #article .article-content .article-list .article-title h2 {
+    font-size: 36px;
+    line-height: 36px;
+    font-weight: 900;
+    margin-bottom: 36px;
+  }
+
+  #article .article-content .article-list .article-card {
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+
+  #article .article-content .article-list .article-card .article-img .badge {
+    font-size: 9px;
+    margin-bottom: 9px;
+    padding: 3px 9px;
+  }
+
+  #article .article-content .article-list .article-card .article-info h3 {
+    font-size: 18px;
+    line-height: 24px;
+    margin-bottom: 9px;
+  }
+
+  #article .article-content .article-list .article-card .article-info p {
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 12px;
+  }
+
+  #article
+    .article-content
+    .article-list
+    .article-card
+    .article-info
+    .article-meta
+    span {
+    font-size: 11px;
+  }
+
+  /* Sidebar */
+
+  #article .article-content .sidebar .box {
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+
+  #article .article-content .sidebar .box h3 {
+    font-size: 23px;
+    line-height: 27px;
+    margin-bottom: 18px;
+  }
+
+  #article .article-content .sidebar .box .item {
+    display: flex;
+    margin-bottom: 24px;
+  }
+
+  #article .article-content .sidebar .box .item .number span {
+    font-size: 27px;
+    line-height: 30px;
+    margin-right: 12px;
+  }
+
+  #article .article-content .sidebar .box .item .item-text h4 {
+    font-size: 14px;
+    line-height: 21px;
+  }
+
+  #article .article-content .sidebar .box .item .item-text p {
+    font-size: 11px;
+    line-height: 15px;
+    margin-top: 3;
+  }
+
+  #article .article-content .sidebar .box .category {
+    font-size: 12px;
+    margin-bottom: 9px;
+    padding: 9px 12px;
   }
 }
 
-@media screen and (min-width: 479px) and (max-width: 767px) {
+@media screen and (max-width: 640px) {
+  #article .article-content .tag {
+    display: none;
+  }
 
-   #home {
+  #article
+    .article-content
+    .article-list
+    .article-card
+    .article-info
+    .article-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #article
+    .article-content
+    .article-list
+    .article-card
+    .article-info
+    .article-meta
+    span {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  #home {
     padding: 120px 0 64px;
   }
 
@@ -44,10 +152,104 @@
   #home .home-content .home-img img {
     height: 376px;
   }
+
+  /* Article */
+
+  #article .article-content .tag {
+    font-size: 14px;
+  }
+
+  #article .article-content .article-list .article-title h2 {
+    font-size: 42px;
+    line-height: 42px;
+    font-weight: 900;
+    margin-bottom: 42px;
+  }
+
+  #article .article-content .article-list .article-card {
+    padding: 28px;
+    margin-bottom: 28px;
+  }
+
+  #article .article-content .article-list .article-card .article-img .badge {
+    font-size: 11px;
+    margin-bottom: 10.5px;
+  }
+
+  #article .article-content .article-list .article-card .article-info h3 {
+    font-size: 21px;
+    line-height: 28px;
+    margin-bottom: 10.5px;
+  }
+
+  #article .article-content .article-list .article-card .article-info p {
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 14px;
+  }
+
+  #article
+    .article-content
+    .article-list
+    .article-card
+    .article-info
+    .article-meta
+    span {
+    font-size: 12px;
+  }
+
+  #article .article-content .article-list .more-articles .btn-more {
+    font-size: 18px;
+    padding: 12px 38px;
+
+    margin-top: 10px;
+  }
+
+  /* Sidebar */
+
+  #article .article-content .sidebar .box {
+    padding: 28px;
+    margin-bottom: 28px;
+  }
+
+  #article .article-content .sidebar .box h3 {
+    font-size: 26px;
+    line-height: 32px;
+    margin-bottom: 21px;
+  }
+
+  #article .article-content .sidebar .box .item {
+    display: flex;
+    margin-bottom: 21px;
+  }
+
+  #article .article-content .sidebar .box .item .number span {
+    font-size: 32px;
+    line-height: 35px;
+    margin-right: 14px;
+  }
+
+  #article .article-content .sidebar .box .item .item-text h4 {
+    font-size: 16px;
+    line-height: 25px;
+  }
+
+  #article .article-content .sidebar .box .item .item-text p {
+    font-size: 12px;
+    line-height: 18px;
+    margin-top: 3.5;
+  }
+
+  #article .article-content .sidebar .box .category {
+    font-size: 14px;
+    margin-bottom: 10.5px;
+    padding: 10.5px 14px;
+  }
 }
 
 @media screen and (max-width: 1024px) {
- #home {
+  /* Home */
+  #home {
     padding: 130px 0 60px;
   }
 
@@ -62,6 +264,28 @@
   #home .home-content .home-img img {
     transform: none;
     width: 100%;
+  }
+
+  /* Article */
+
+  #article .article-content {
+    flex-direction: column;
+  }
+
+  #article .article-content .article-list .article-card {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  #article
+    .article-content
+    .article-list
+    .article-card
+    .article-info
+    .article-meta
+    span {
+    flex-basis: 50%;
+    margin-right: 0;
   }
 }
 

@@ -37,6 +37,7 @@ button {
 
 .flex-between-center {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
 }
@@ -215,7 +216,6 @@ button {
   transform: rotate(45deg);
 }
 
-
 #home .home-content {
   display: flex;
   flex-wrap: wrap;
@@ -305,6 +305,11 @@ button {
   gap: 32px;
 }
 
+#article .article-content .tag {
+  font-size: 16px;
+  align-self: flex-start;
+}
+
 #article .article-content .article-list {
   flex: 2;
 }
@@ -380,7 +385,7 @@ button {
 }
 
 #article .article-content .article-list .article-card .article-info p {
-  font-size: 18px;
+  font-size: 17px;
   line-height: 29px;
   margin-bottom: 16px;
 }
@@ -430,6 +435,7 @@ button {
   background-color: #000;
   color: #fff;
   margin-top: 20px;
+  box-shadow: 4px 4px 0 #000;
 }
 
 /* Sidebar */
@@ -438,6 +444,7 @@ button {
   flex: 1;
   position: sticky;
   top: 110px;
+  z-index: 40;
 }
 
 #article .article-content .sidebar .box {
@@ -455,7 +462,7 @@ button {
 
 #article .article-content .sidebar .box .item {
   display: flex;
-  
+  margin-bottom: 24px;
 }
 
 #article .article-content .sidebar .box .item .number span {
@@ -491,7 +498,7 @@ button {
 
 #article .article-content .sidebar .box .category {
   display: block;
-  margin-top: 12px;
+  margin-bottom: 12px;
   padding: 12px 16px;
   font-weight: 700;
 }
