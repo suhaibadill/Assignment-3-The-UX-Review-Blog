@@ -92,6 +92,7 @@ button {
 
 .badge {
   position: absolute;
+  padding: 4px 8px;
   top: -8px;
   right: -8px;
   color: #fff;
@@ -441,7 +442,7 @@ button {
 /* Sidebar */
 
 #article .article-content .sidebar {
-  flex: 1;
+  align-items: flex-start;
   position: sticky;
   top: 110px;
   z-index: 40;
@@ -554,7 +555,7 @@ button {
   position: relative;
 }
 
-.section-title h3 {
+.section-title h2 {
   font-size: 48px;
   line-height: 1;
   font-weight: 900;
@@ -576,10 +577,9 @@ button {
   transform: rotate(1deg);
 }
 
- #authors .authors-cards {
+#authors .authors-cards {
   display: flex;
   gap: 32px;
-
 }
 
 #authors .authors-cards .author {
@@ -587,19 +587,19 @@ button {
   text-align: center;
   border: 4px solid #000;
   position: relative;
-
+  box-shadow: 6px 6px 0 #000;
 }
 
 #authors .authors-cards .alix {
-  background-color: #FEF9C2;
+  background-color: #fef9c2;
 }
 
 #authors .authors-cards .arnold {
-  background-color: #DBFCE7;
+  background-color: #dbfce7;
 }
 
 #authors .authors-cards .mike {
-  background-color: #FCE7F3;
+  background-color: #fce7f3;
 }
 
 #authors .authors-cards .author .badge {
@@ -630,7 +630,6 @@ button {
 #authors .authors-cards .author .desc {
   line-height: 1.6;
   margin-bottom: 24px;
-
 }
 
 #authors .authors-cards .author .accounts {
@@ -648,4 +647,4 @@ button {
   align-items: center;
   background-color: #000;
   color: #fff;
-} 
+}
