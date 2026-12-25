@@ -65,7 +65,7 @@ button {
   border: 2px solid #000;
 }
 
-.bd-y {
+.pd-y {
   padding-block: 80px;
 }
 
@@ -647,4 +647,250 @@ button {
   align-items: center;
   background-color: #000;
   color: #fff;
+}
+
+/* Community */
+
+#community {
+  background-color: #f5f5f5;
+}
+
+#community .community-content {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+}
+
+#community .community-content .community-info {
+  width: 50%;
+}
+
+#community .community-content .community-info h3 {
+  font-size: 32px;
+  line-height: 1.1;
+  font-weight: 900;
+  margin-bottom: 32px;
+}
+
+#community .community-content .community-info p {
+  font-size: 20px;
+  line-height: 1.6;
+  font-weight: 600;
+  background-color: #fff;
+  padding: 16px;
+  margin-bottom: 32px;
+}
+
+#community .community-content .community-info .serves {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+#community .community-content .community-info .serves .icon {
+  width: 48px;
+  height: 48px;
+  font-size: 20px;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#community .community-content .community-info .serves .icon-red {
+  background-color: #e7000b;
+}
+
+#community .community-content .community-info .serves .icon-blue {
+  background-color: #155dfc;
+}
+
+#community .community-content .community-info .serves .icon-purple {
+  background-color: #ad46ff;
+}
+
+#community .community-content .community-info .serves .icon-green {
+  background-color: #00c950;
+}
+
+#community .community-content .community-info .btn-join {
+  padding: 20px 40px;
+  font-size: 22px;
+  margin-top: 24px;
+  background-color: #000;
+  color: #fff;
+}
+
+#community .community-content .community-info .btn-join i {
+  margin-right: 12px;
+}
+
+#community .community-content .reviews {
+  width: 50%;
+  padding: 40px;
+  background-color: #fff;
+  border: 4px solid #000;
+  box-shadow: 6px 6px 0 #000;
+}
+
+#community .community-content .reviews h4 {
+  font-size: 27px;
+  line-height: 1.2;
+  font-weight: 900;
+  margin-bottom: 32px;
+}
+
+#community .community-content .reviews .review-card {
+  margin-top: 32px;
+  padding: 16px 16px 16px 24px;
+}
+
+#community .community-content .reviews .card-one {
+  background-color: #fef2f2;
+}
+
+#community .community-content .reviews .card-two {
+  background-color: #eff6ff;
+}
+
+#community .community-content .reviews .card-two {
+  background-color: #faf5ff;
+}
+
+#community .community-content .reviews .review-card p {
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+#community .community-content .reviews .review-card .user {
+  display: flex;
+  align-items: center;
+}
+
+#community .community-content .reviews .review-card .user img {
+  width: 48px;
+  height: 48px;
+  margin-right: 16px;
+}
+
+#community .community-content .reviews .review-card .user h5 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+#community .community-content .reviews .review-card .user span {
+  display: block;
+  font-size: 14px;
+  color: #525252;
+}
+
+/* Footer */
+
+.footer {
+  background-color: #000;
+  color: #fff;
+}
+
+.footer  h2 {
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.footer  h3 {
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 1.3;
+  margin-bottom: 32px;
+}
+
+.footer p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.footer a {
+  color: #fff;
+}
+
+.footer .footer-top {
+  display: flex;
+  gap: 48px;
+  padding-bottom: 48px;
+  border: 4px solid #000;
+}
+
+.footer .footer-top .footer-text {
+  flex: 2;
+}
+
+.footer .footer-top .footer-text .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.footer .footer-top .footer-text .footer-logo span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  font-size: 24px;
+  background-color: #fff;
+  color: #000;
+}
+
+.footer .footer-top .footer-links {
+  flex: 1;
+}
+
+.footer .footer-top .footer-links li {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.footer .footer-top .newsletter {
+  flex: 2;
+}
+
+.footer .footer-top .newsletter input {
+  font-size: 18px;
+  font-weight: 600;
+  width: 100%;
+  margin: 24px 0 16px;
+  padding: 16px;
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #fff;
+  font-family: inherit;
+}
+
+.footer .footer-top .newsletter button {
+  font-size: 18px;
+  font-weight: 700;
+  width: 100%;
+  padding: 16px;
+  background-color: #ffdf20;
+  border: 4px solid #000;
+}
+
+.footer .footer-bottom {
+  font-weight: 600;
+  gap: 16px;
+  padding-top: 32px;
+  border-top: 4px solid #fff;
+}
+
+.footer .footer-bottom div {
+  display: flex;
+  gap: 32px;
 }
