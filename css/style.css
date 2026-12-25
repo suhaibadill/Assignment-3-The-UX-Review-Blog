@@ -131,7 +131,7 @@ button {
   top: 0;
   left: 0;
   width: 100%;
-  z-index: 50;
+  z-index: 999;
 }
 
 .navbar .container {
@@ -302,6 +302,7 @@ button {
 
 #article .article-content {
   display: flex;
+  align-items: flex-start;
   flex-wrap: wrap;
   gap: 32px;
 }
@@ -442,7 +443,6 @@ button {
 /* Sidebar */
 
 #article .article-content .sidebar {
-  align-items: flex-start;
   position: sticky;
   top: 110px;
   z-index: 40;
