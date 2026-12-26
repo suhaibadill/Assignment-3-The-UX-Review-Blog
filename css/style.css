@@ -264,6 +264,10 @@ button {
   gap: 15px;
 }
 
+#home .home-text .buttons button i {
+  margin-right: 8px;
+}
+
 #home .home-text .buttons .btn-start {
   background-color: #000;
   color: #fff;
@@ -754,11 +758,11 @@ button {
 }
 
 #community .community-content .reviews .card-two {
-  background-color: #eff6ff;
+  background-color: #EFF6FF;
 }
 
-#community .community-content .reviews .card-two {
-  background-color: #faf5ff;
+#community .community-content .reviews .card-three {
+  background-color: #FAF5FF;
 }
 
 #community .community-content .reviews .review-card p {
@@ -845,6 +849,10 @@ button {
   font-size: 24px;
   background-color: #fff;
   color: #000;
+}
+
+.footer .footer-top .footer-meta {
+  flex: 3;
 }
 
 .footer .footer-top .footer-links {

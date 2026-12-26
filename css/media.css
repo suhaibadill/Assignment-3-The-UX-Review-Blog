@@ -1,4 +1,8 @@
-@media screen and (max-width: 1279px) {
+/* Mobile: 640px */
+
+@media screen and (max-width: 640px) {
+  /* Navbar */
+
   .navbar .content .nav-links {
     display: none;
   }
@@ -16,27 +20,10 @@
     border-radius: 4px;
   }
 
-  /* Footer */
-  .footer .footer-bottom {
-    flex-direction: column;
-  }
-}
-
-@media screen and (min-width: 1024px) and (max-width: 1279px) {
-  #authors .authors-cards {
-    flex-wrap: wrap;
-  }
-
-  #authors .authors-cards .author {
-    width: 48%;
-  }
-}
-
-@media screen and (max-width: 1024px) {
   /* Home */
 
   #home {
-    padding: 130px 0 60px;
+    padding: 120px 0 64px;
   }
 
   #home .home-content {
@@ -50,6 +37,22 @@
   #home .home-content .home-img img {
     transform: none;
     width: 100%;
+    height: 376px;
+  }
+
+  #home .home-text h1 {
+    font-size: 54px;
+    line-height: 79px;
+  }
+
+  #home .home-text p {
+    font-size: 18px;
+    line-height: 24px;
+    padding: 14px;
+  }
+
+  #home .home-text .buttons .btn {
+    font-size: 16px;
   }
 
   /* Article */
@@ -58,104 +61,19 @@
     flex-direction: column;
   }
 
-  #article .article-content .article-list .article-card {
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  #article
-    .article-content
-    .article-list
-    .article-card
-    .article-info
-    .article-meta
-    span {
-    flex-basis: 50%;
-    margin-right: 0;
-  }
-
-  #authors .authors-cards {
-    flex-wrap: wrap;
-    row-gap: 32px;
-  }
-
-  #article .article-content .sidebar {
-    position: static;
-    width: 100%;
-  }
-
-  /* Community */
-
-  #community .community-content {
-    flex-wrap: wrap;
-  }
-
-  #community .community-content .community-info {
-    width: 100%;
-  }
-
-  #community .community-content .reviews {
-    width: 100%;
-  }
-
-  /* Footer */
-  .footer .footer-top {
-    flex-wrap: wrap;
-  }
-
-  .footer .footer-top .footer-text {
-    flex-basis: 100%;
-  }
-
-  .footer .footer-top .footer-links {
-    flex-basis: 100%;
-  }
-
-  .footer .footer-top .newsletter {
-    flex-basis: 100%;
-  }
-}
-
-@media screen and (max-width: 767px) {
-  .section-title {
-    margin-bottom: 48px;
-  }
-
-  #home {
-    padding: 120px 0 64px;
-  }
-
-  #home .home-text h1 {
-    font-size: 63px;
-    line-height: 79px;
-  }
-
-  #home .home-text p {
-    font-size: 21px;
-    line-height: 28px;
-  }
-
-  #home .home-text .buttons .btn {
-    font-size: 18px;
-  }
-  #home .home-content .home-img img {
-    height: 376px;
-  }
-
-  /* Article */
-
   #article .article-content .tag {
-    font-size: 14px;
+    display: none;
   }
 
   #article .article-content .article-list .article-title h2 {
-    font-size: 42px;
-    line-height: 42px;
-    font-weight: 900;
+    font-size: 35px;
+    line-height: 35px;
     margin-bottom: 42px;
   }
 
   #article .article-content .article-list .article-card {
+    flex-direction: column;
+    gap: 10px;
     padding: 28px;
     margin-bottom: 28px;
   }
@@ -182,19 +100,35 @@
     .article-list
     .article-card
     .article-info
+    .article-meta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #article
+    .article-content
+    .article-list
+    .article-card
+    .article-info
     .article-meta
     span {
     font-size: 12px;
+    flex-basis: 50%;
+    margin-right: 0;
   }
 
   #article .article-content .article-list .more-articles .btn-more {
     font-size: 18px;
     padding: 12px 38px;
-
     margin-top: 10px;
   }
 
   /* Sidebar */
+
+  #article .article-content .sidebar {
+    position: static;
+    width: 100%;
+  }
 
   #article .article-content .sidebar .box {
     padding: 28px;
@@ -226,7 +160,7 @@
   #article .article-content .sidebar .box .item .item-text p {
     font-size: 12px;
     line-height: 18px;
-    margin-top: 3.5;
+    margin-top: 3.5px;
   }
 
   #article .article-content .sidebar .box .category {
@@ -235,20 +169,30 @@
     padding: 10.5px 14px;
   }
 
-  /* Author */
+  /* Authors */
+
+  .section-title {
+    margin-bottom: 44px;
+  }
 
   .section-title h2 {
-    font-size: 42px;
-    line-height: 42px;
-    margin-bottom: 14px;
+    font-size: 36px;
+    line-height: 36px;
+    margin-bottom: 10px;
   }
 
   .section-title p {
-    font-size: 18px;
+    font-size: 16px;
     line-height: 25px;
   }
 
+  #authors .authors-cards {
+    flex-wrap: wrap;
+    row-gap: 32px;
+  }
+
   #authors .authors-cards .author {
+    width: 100%;
     padding: 28px;
   }
 
@@ -268,6 +212,7 @@
     line-height: 21px;
     margin-bottom: 21px;
   }
+
   #authors .authors-cards .author .badge {
     font-size: 11px;
   }
@@ -278,11 +223,384 @@
     padding: 70px 0;
   }
 
+  #community .community-content {
+    flex-wrap: wrap;
+  }
+
+  #community .community-content .community-info {
+    width: 100%;
+  }
+
+  #community .community-content .reviews {
+    width: 100%;
+    padding: 35px;
+  }
+
   #community .community-content .community-info h3 {
+    font-size: 28px;
     margin-bottom: 28px;
   }
 
   #community .community-content .community-info p {
+    padding: 14px;
+    font-size: 18px;
+    line-height: 28px;
+    margin-bottom: 28px;
+  }
+
+  #community .community-content .community-info .serves {
+    font-size: 16px;
+    line-height: 25px;
+    margin-bottom: 21px;
+  }
+
+  #community .community-content .community-info .btn-join {
+    padding: 17px 34px;
+    font-size: 20px;
+  }
+
+  #community .community-content .reviews h4 {
+    font-size: 24px;
+    line-height: 25px;
+    margin-bottom: 28px;
+  }
+
+  #community .community-content .reviews .review-card {
+    margin-top: 28px;
+    padding: 14px 14px 14px 21px;
+  }
+
+  #community .community-content .reviews .review-card p {
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 14px;
+  }
+
+  #community .community-content .reviews .review-card .user img {
+    width: 42px;
+    height: 42px;
+    margin-right: 14px;
+  }
+
+  #community .community-content .reviews .review-card .user h5 {
+    font-size: 16px;
+    line-height: 25px;
+  }
+
+  #community .community-content .reviews .review-card .user span {
+    font-size: 12px;
+  }
+
+  /* Footer */
+
+  .footer {
+    padding: 70px 0;
+  }
+
+  .footer h2 {
+    font-size: 28px;
+  }
+
+  .footer h3 {
+    font-size: 20px;
+    margin-bottom: 28px;
+  }
+
+  .footer p {
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 28px;
+  }
+
+  .footer .footer-top {
+    flex-wrap: wrap;
+    gap: 32px;
+  }
+
+  .footer .footer-top .footer-text {
+    flex-basis: 100%;
+  }
+
+  .footer .footer-top .footer-meta {
+    flex-wrap: wrap;
+    flex-basis: 100%;
+  }
+
+  .footer .footer-top .footer-links li {
+    margin-bottom: 14px;
+  }
+
+  .footer .footer-top .newsletter {
+    flex: 3;
+    flex-basis: 100%;
+    margin-top: 28px;
+  }
+
+  .footer .footer-top .footer-text .footer-logo {
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .footer .footer-top .footer-text .footer-logo span {
+    width: 56px;
+    height: 56px;
+    font-size: 16px;
+  }
+
+  .footer .footer-top .newsletter input {
+    font-size: 16px;
+    padding: 14px;
+    margin-top: 0;
+  }
+
+  .footer .footer-top .newsletter button {
+    font-size: 16px;
+    padding: 14px 0;
+  }
+
+  .footer .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 28px;
+  }
+
+  .footer .footer-bottom p {
+    margin-bottom: 0;
+  }
+
+  .footer a {
+    font-size: 14px;
+  }
+}
+
+/*  Small Tablet: 641px - 767px */
+
+@media screen and (min-width: 641px) and (max-width: 767px) {
+  /* Navbar */
+
+  .navbar .content .nav-links {
+    display: none;
+  }
+
+  .navbar .content .btn-subscribe {
+    display: none;
+  }
+
+  .navbar .content .padeg {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+  }
+
+  /* Home */
+
+  #home {
+    padding: 120px 0 64px;
+  }
+
+  #home .home-content {
+    flex-direction: column;
+  }
+
+  #home .home-content .home-img {
+    align-self: normal;
+  }
+
+  #home .home-content .home-img img {
+    transform: none;
+    width: 100%;
+    height: 376px;
+  }
+
+  #home .home-text h1 {
+    font-size: 63px;
+    line-height: 79px;
+  }
+
+  #home .home-text p {
+    font-size: 21px;
+    line-height: 28px;
+  }
+
+  #home .home-text .buttons .btn {
+    font-size: 18px;
+  }
+
+  /* Article */
+
+  #article .article-content {
+    flex-direction: column;
+  }
+
+  #article .article-content .tag {
+    font-size: 14px;
+  }
+
+  #article .article-content .article-list .article-title h2 {
+    font-size: 42px;
+    line-height: 42px;
+    margin-bottom: 42px;
+  }
+
+  #article .article-content .article-list .article-card {
+    flex-direction: column;
+    gap: 10px;
+    padding: 28px;
+    margin-bottom: 28px;
+  }
+
+  #article .article-content .article-list .article-card .article-img .badge {
+    font-size: 11px;
+    margin-bottom: 10.5px;
+  }
+
+  #article .article-content .article-list .article-card .article-info h3 {
+    font-size: 21px;
+    line-height: 28px;
+    margin-bottom: 10.5px;
+  }
+
+  #article .article-content .article-list .article-card .article-info p {
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 14px;
+  }
+
+  #article
+    .article-content
+    .article-list
+    .article-card
+    .article-info
+    .article-meta
+    span {
+    font-size: 12px;
+    flex-basis: 50%;
+    margin-right: 0;
+  }
+
+  #article .article-content .article-list .more-articles .btn-more {
+    font-size: 18px;
+    padding: 12px 38px;
+    margin-top: 10px;
+  }
+
+  /* Sidebar */
+
+  #article .article-content .sidebar {
+    position: static;
+    width: 100%;
+  }
+
+  #article .article-content .sidebar .box {
+    padding: 28px;
+    margin-bottom: 28px;
+  }
+
+  #article .article-content .sidebar .box h3 {
+    font-size: 26px;
+    line-height: 32px;
+    margin-bottom: 21px;
+  }
+
+  #article .article-content .sidebar .box .item {
+    display: flex;
+    margin-bottom: 21px;
+  }
+
+  #article .article-content .sidebar .box .item .number span {
+    font-size: 32px;
+    line-height: 35px;
+    margin-right: 14px;
+  }
+
+  #article .article-content .sidebar .box .item .item-text h4 {
+    font-size: 16px;
+    line-height: 25px;
+  }
+
+  #article .article-content .sidebar .box .item .item-text p {
+    font-size: 12px;
+    line-height: 18px;
+    margin-top: 3.5px;
+  }
+
+  #article .article-content .sidebar .box .category {
+    font-size: 14px;
+    margin-bottom: 10.5px;
+    padding: 10.5px 14px;
+  }
+
+  /* Authors */
+
+  .section-title {
+    margin-bottom: 48px;
+  }
+
+  .section-title h2 {
+    font-size: 36px;
+    line-height: 36px;
+    margin-bottom: 14px;
+  }
+
+  .section-title p {
+    font-size: 18px;
+    line-height: 25px;
+  }
+
+  #authors .authors-cards {
+    flex-wrap: wrap;
+    row-gap: 32px;
+  }
+
+  #authors .authors-cards .author {
+    width: 100%;
+    padding: 28px;
+  }
+
+  #authors .authors-cards .author h4 {
+    font-size: 28px;
+    line-height: 28px;
+    margin-bottom: 7px;
+  }
+
+  #authors .authors-cards .author .role {
+    font-size: 14px;
+    margin-bottom: 14px;
+  }
+
+  #authors .authors-cards .author .desc {
+    font-size: 14px;
+    line-height: 21px;
+    margin-bottom: 21px;
+  }
+
+  #authors .authors-cards .author .badge {
+    font-size: 11px;
+  }
+
+  /* Community */
+
+  #community {
+    padding: 70px 0;
+  }
+
+  #community .community-content {
+    flex-wrap: wrap;
+  }
+
+  #community .community-content .community-info,
+  #community .community-content .reviews {
+    width: 100%;
+  }
+
+  #community .community-info h3 {
+    margin-bottom: 28px;
+  }
+
+  #community .community-info p {
     padding: 14px;
     font-size: 18px;
     line-height: 28px;
@@ -344,7 +662,6 @@
 
   .footer h2 {
     font-size: 28px;
-    font-weight: 900;
   }
 
   .footer h3 {
@@ -359,11 +676,31 @@
   }
 
   .footer .footer-top {
+    flex-wrap: wrap;
     gap: 32px;
   }
 
-  .footer a {
-    font-size: 14px;
+  .footer .footer-top .footer-text {
+    flex-basis: 100%;
+  }
+
+  .footer .footer-top .footer-meta {
+    flex-wrap: wrap;
+  }
+
+  .footer .footer-top .footer-meta {
+    flex-basis: 100%;
+  }
+
+  .footer .footer-top .newsletter {
+    flex: 3;
+    flex-basis: 100%;
+    margin-top: 28px;
+  }
+
+  .footer .footer-top .footer-text .footer-logo {
+    gap: 14px;
+    margin-bottom: 28px;
   }
 
   .footer .footer-top .footer-text .footer-logo span {
@@ -372,12 +709,7 @@
     font-size: 16px;
   }
 
-  .footer .footer-top .footer-text .footer-logo {
-    gap: 14px;
-    margin-bottom: 28px;
-  }
-
-  .footer .footer-top .footer-links li  {
+  .footer .footer-top .footer-links li {
     margin-bottom: 14px;
   }
 
@@ -393,6 +725,7 @@
   }
 
   .footer .footer-bottom {
+    flex-direction: column;
     gap: 10px;
     padding-top: 28px;
   }
@@ -400,98 +733,62 @@
   .footer .footer-bottom p {
     margin-bottom: 0;
   }
+
+  .footer a {
+    font-size: 14px;
+  }
 }
 
-@media screen and (max-width: 640px) {
-  #article .article-content .tag {
+/* Tablet: 768px - 1024px */
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  /* Navbar */
+
+  .navbar .content .nav-links {
     display: none;
   }
 
-  #article
-    .article-content
-    .article-list
-    .article-card
-    .article-info
-    .article-meta {
-    flex-direction: column;
-    align-items: flex-start;
+  .navbar .content .btn-subscribe {
+    display: none;
   }
 
-  #article
-    .article-content
-    .article-list
-    .article-card
-    .article-info
-    .article-meta
-    span {
-    font-size: 12px;
-  }
-}
-
-@media screen and (max-width: 480px) {
-  .section-title h2 {
-    font-size: 33px;
-    line-height: 33px;
-    margin-bottom: 12px;
+  .navbar .content .padeg {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
   }
 
-  .section-title p {
-    font-size: 15px;
-    line-height: 21px;
-  }
+  /* Home */
 
   #home {
-    padding: 100px 0 60px;
+    padding: 130px 0 60px;
   }
 
-  #home .home-text h1 {
-    font-size: 54px;
-    line-height: 68px;
+  #home .home-content {
+    flex-direction: column;
   }
 
-  #home .home-text p {
-    font-size: 18px;
-    line-height: 24px;
-  }
-
-  #home .home-text .buttons .btn {
-    font-size: 14px;
+  #home .home-content .home-img {
+    align-self: normal;
   }
 
   #home .home-content .home-img img {
-    height: 280px;
+    transform: none;
+    width: 100%;
   }
 
   /* Article */
 
-  #article .article-content .article-list .article-title h2 {
-    font-size: 36px;
-    line-height: 36px;
-    font-weight: 900;
-    margin-bottom: 36px;
+  #article .article-content {
+    flex-direction: column;
   }
 
   #article .article-content .article-list .article-card {
-    padding: 24px;
-    margin-bottom: 24px;
-  }
-
-  #article .article-content .article-list .article-card .article-img .badge {
-    font-size: 9px;
-    margin-bottom: 9px;
-    padding: 3px 9px;
-  }
-
-  #article .article-content .article-list .article-card .article-info h3 {
-    font-size: 18px;
-    line-height: 24px;
-    margin-bottom: 9px;
-  }
-
-  #article .article-content .article-list .article-card .article-info p {
-    font-size: 14px;
-    line-height: 22px;
-    margin-bottom: 12px;
+    flex-direction: column;
+    gap: 10px;
   }
 
   #article
@@ -501,198 +798,98 @@
     .article-info
     .article-meta
     span {
-    font-size: 11px;
+    flex-basis: 50%;
+    margin-right: 0;
   }
 
-  /* Sidebar */
-
-  #article .article-content .sidebar .box {
-    padding: 24px;
-    margin-bottom: 24px;
-  }
-
-  #article .article-content .sidebar .box h3 {
-    font-size: 23px;
-    line-height: 27px;
-    margin-bottom: 18px;
-  }
-
-  #article .article-content .sidebar .box .item {
-    display: flex;
-    margin-bottom: 24px;
-  }
-
-  #article .article-content .sidebar .box .item .number span {
-    font-size: 27px;
-    line-height: 30px;
-    margin-right: 12px;
-  }
-
-  #article .article-content .sidebar .box .item .item-text h4 {
-    font-size: 14px;
-    line-height: 21px;
-  }
-
-  #article .article-content .sidebar .box .item .item-text p {
-    font-size: 11px;
-    line-height: 15px;
-    margin-top: 3;
-  }
-
-  #article .article-content .sidebar .box .category {
-    font-size: 12px;
-    margin-bottom: 9px;
-    padding: 9px 12px;
+  #article .article-content .sidebar {
+    position: static;
+    width: 100%;
   }
 
   /* Authors */
 
-  #authors {
-    padding: 60px 0;
+  #authors .authors-cards {
+    flex-wrap: wrap;
+    row-gap: 32px;
   }
 
   #authors .authors-cards .author {
-    padding: 24px;
-  }
-
-  #authors .authors-cards .author h4 {
-    font-size: 23px;
-    line-height: 27px;
-    margin-bottom: 6px;
-  }
-
-  #authors .authors-cards .author .role {
-    font-size: 12px;
-    margin-bottom: 12px;
-  }
-
-  #authors .authors-cards .author .desc {
-    font-size: 12px;
-    line-height: 20px;
-    margin-bottom: 18px;
-  }
-
-  #authors .authors-cards .author .badge {
-    font-size: 9px;
+    width: 100%;
   }
 
   /* Community */
 
-  #community {
-    padding: 60px 0;
+  #community .community-content {
+    flex-wrap: wrap;
   }
 
-  #community .community-content .community-info h3 {
-    font-size: 25px;
-    line-height: 30px;
-    margin-bottom: 24px;
+  #community .community-content .community-info {
+    width: 100%;
   }
 
-  #community .community-content .community-info p {
-    padding: 12px;
-    font-size: 15px;
-    line-height: 24px;
-  }
-
-  #community .community-content .community-info .btn-join {
-    padding: 15px 30px;
-    font-size: 20px;
-  }
-
-  #community .community-content .reviews h4 {
-    font-size: 24px;
-    line-height: 25px;
-    margin-bottom: 28px;
-  }
-
-  #community .community-content .reviews .review-card {
-    margin-top: 28px;
-    padding: 12px 12px 12px 18px;
-  }
-
-  #community .community-content .reviews .review-card p {
-    font-size: 14px;
-    line-height: 22px;
-    margin-bottom: 12px;
-  }
-
-  #community .community-content .reviews .review-card .user img {
-    width: 36px;
-    height: 36px;
-    margin-right: 8px;
-  }
-
-  #community .community-content .reviews .review-card .user h5 {
-    font-size: 14px;
-    line-height: 21px;
-  }
-
-  #community .community-content .reviews .review-card .user span {
-    font-size: 11px;
+  #community .community-content .reviews {
+    width: 100%;
   }
 
   /* Footer */
 
-  .footer {
-    padding: 60px 0;
-  }
-
-  .footer h2 {
-    font-size: 24px;
-    font-weight: 900;
-  }
-
-  .footer h3 {
-    font-size: 18px;
-    margin-bottom: 24px;
-  }
-
-  .footer p {
-    font-size: 14px;
-    line-height: 22px;
-    margin-bottom: 24px;
-  }
-
   .footer .footer-top {
-    gap: 30px;
+    flex-wrap: wrap;
   }
 
-  .footer a {
-    font-size: 12px;
+  .footer .footer-top .footer-text {
+    flex-basis: 100%;
   }
 
-  .footer .footer-top .footer-text .footer-logo span {
-    width: 48px;
-    height: 48px;
-    font-size: 14px;
+  .footer .footer-top .footer-meta {
+    flex-wrap: wrap;
   }
 
-  .footer .footer-top .footer-text .footer-logo {
-    gap: 12px;
-    margin-bottom: 24px;
-  }
-
-    .footer .footer-top .footer-links li a {
-    font-size: 14px;
-  }
-
-  .footer .footer-top .newsletter input {
-    font-size: 14px;
-    padding: 12px;
-    margin-top: 0;
-  }
-
-  .footer .footer-top .newsletter button {
-    font-size: 14px;
-    padding: 12px 0;
+  .footer .footer-top .newsletter {
+    flex: 3;
   }
 
   .footer .footer-bottom {
-    gap: 10px;
-    padding-top: 28px;
+    flex-direction: column;
+  }
+}
+
+ /* Laptop: 1025px - 1279px */
+
+@media screen and (min-width: 1025px) and (max-width: 1279px) {
+  /* Navbar */
+
+  .navbar .content .nav-links {
+    display: none;
   }
 
-  .footer .footer-bottom p {
-    margin-bottom: 0;
+  .navbar .content .btn-subscribe {
+    display: none;
+  }
+
+  .navbar .content .padeg {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+  }
+
+  /* Authors */
+
+  #authors .authors-cards {
+    flex-wrap: wrap;
+  }
+
+  #authors .authors-cards .author {
+    width: 48%;
+  }
+
+  /* Footer */
+
+  .footer .footer-bottom {
+    flex-direction: column;
   }
 }
