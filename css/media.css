@@ -99,7 +99,21 @@
   }
 
   /* Footer */
+  .footer .footer-top {
+    flex-wrap: wrap;
+  }
 
+  .footer .footer-top .footer-text {
+    flex-basis: 100%;
+  }
+
+  .footer .footer-top .footer-links {
+    flex-basis: 100%;
+  }
+
+  .footer .footer-top .newsletter {
+    flex-basis: 100%;
+  }
 }
 
 @media screen and (max-width: 767px) {
@@ -321,6 +335,71 @@
   #community .community-content .reviews .review-card .user span {
     font-size: 12px;
   }
+
+  /* Footer */
+
+  .footer {
+    padding: 70px 0;
+  }
+
+  .footer h2 {
+    font-size: 28px;
+    font-weight: 900;
+  }
+
+  .footer h3 {
+    font-size: 20px;
+    margin-bottom: 28px;
+  }
+
+  .footer p {
+    font-size: 16px;
+    line-height: 26px;
+    margin-bottom: 28px;
+  }
+
+  .footer .footer-top {
+    gap: 32px;
+  }
+
+  .footer a {
+    font-size: 14px;
+  }
+
+  .footer .footer-top .footer-text .footer-logo span {
+    width: 56px;
+    height: 56px;
+    font-size: 16px;
+  }
+
+  .footer .footer-top .footer-text .footer-logo {
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .footer .footer-top .footer-links li  {
+    margin-bottom: 14px;
+  }
+
+  .footer .footer-top .newsletter input {
+    font-size: 16px;
+    padding: 14px;
+    margin-top: 0;
+  }
+
+  .footer .footer-top .newsletter button {
+    font-size: 16px;
+    padding: 14px 0;
+  }
+
+  .footer .footer-bottom {
+    gap: 10px;
+    padding-top: 28px;
+  }
+
+  .footer .footer-bottom p {
+    margin-bottom: 0;
+  }
 }
 
 @media screen and (max-width: 640px) {
@@ -351,8 +430,8 @@
 
 @media screen and (max-width: 480px) {
   .section-title h2 {
-    font-size: 36px;
-    line-height: 36px;
+    font-size: 33px;
+    line-height: 33px;
     margin-bottom: 12px;
   }
 
@@ -468,6 +547,10 @@
 
   /* Authors */
 
+  #authors {
+    padding: 60px 0;
+  }
+
   #authors .authors-cards .author {
     padding: 24px;
   }
@@ -546,5 +629,70 @@
 
   #community .community-content .reviews .review-card .user span {
     font-size: 11px;
+  }
+
+  /* Footer */
+
+  .footer {
+    padding: 60px 0;
+  }
+
+  .footer h2 {
+    font-size: 24px;
+    font-weight: 900;
+  }
+
+  .footer h3 {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  .footer p {
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 24px;
+  }
+
+  .footer .footer-top {
+    gap: 30px;
+  }
+
+  .footer a {
+    font-size: 12px;
+  }
+
+  .footer .footer-top .footer-text .footer-logo span {
+    width: 48px;
+    height: 48px;
+    font-size: 14px;
+  }
+
+  .footer .footer-top .footer-text .footer-logo {
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+    .footer .footer-top .footer-links li a {
+    font-size: 14px;
+  }
+
+  .footer .footer-top .newsletter input {
+    font-size: 14px;
+    padding: 12px;
+    margin-top: 0;
+  }
+
+  .footer .footer-top .newsletter button {
+    font-size: 14px;
+    padding: 12px 0;
+  }
+
+  .footer .footer-bottom {
+    gap: 10px;
+    padding-top: 28px;
+  }
+
+  .footer .footer-bottom p {
+    margin-bottom: 0;
   }
 }
