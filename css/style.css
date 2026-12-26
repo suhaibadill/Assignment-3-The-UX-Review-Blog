@@ -70,7 +70,7 @@ button {
 }
 
 .pd-x-32 {
-  padding: 0 32px;
+  padding-inline: 32px;
 }
 
 .btn {
@@ -758,11 +758,11 @@ button {
 }
 
 #community .community-content .reviews .card-two {
-  background-color: #EFF6FF;
+  background-color: #eff6ff;
 }
 
 #community .community-content .reviews .card-three {
-  background-color: #FAF5FF;
+  background-color: #faf5ff;
 }
 
 #community .community-content .reviews .review-card p {
